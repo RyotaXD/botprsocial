@@ -1,6 +1,6 @@
 # PR.SOCIAL Instagram Automation (`botprsocial`)
 
-Script otomatisasi tugas **Instagram** (Follow, Like, dan Comment) untuk platform **PR.SOCIAL** berbasis Python & Cython dengan eksekusi langsung melalui endpoint GraphQL Instagram, dashboard terminal real-time, serta sistem aktivasi lisensi per perangkat.
+Script otomatisasi tugas **Instagram** (Follow, Like, dan Comment) untuk platform **PR.SOCIAL** berbasis Python dengan eksekusi langsung melalui endpoint GraphQL Instagram, dashboard terminal real-time, serta sistem aktivasi lisensi per perangkat.
 
 ---
 
@@ -40,7 +40,7 @@ pkg install python clang git -y
 Clone repository ini lalu instal dependensi dan compile ekstensi Cython-nya:
 
 ```bash
-git clone [https://github.com/RyotaXD/botprsocial.git](https://github.com/RyotaXD/botprsocial.git)
+git clone https://github.com/RyotaXD/botprsocial.git
 cd botprsocial
 pip install -r requirements.txt setuptools
 python setup.py build_ext --inplace
