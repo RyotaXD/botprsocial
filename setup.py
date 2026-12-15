@@ -24,13 +24,18 @@ ext_modules = [
 		name="botprsocial",
 		sources=["botprsocial.cpp"],
 		libraries=["curl", "crypto", "z", "dl"],
-		extra_compile_args=["-O3", "-std=c++17", "-fvisibility=hidden"],
+		extra_compile_args=[
+			"-O3",
+			"-std=c++17",
+			"-fvisibility=hidden",
+			"-fno-ident",
+		],
 	)
 ]
 
 setup(
 	name="botprsocial",
-	version="4.0",
+	version="6.0",
 	ext_modules=ext_modules,
 	cmdclass={"build_ext": StripBuildExt},
 )
