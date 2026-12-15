@@ -35,7 +35,7 @@ ext_modules = [
 
 setup(
 	name="botprsocial",
-	version="6.0",
+	version="6.2",
 	ext_modules=ext_modules,
 	cmdclass={"build_ext": StripBuildExt},
 )
