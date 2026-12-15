@@ -2,3 +2,4 @@ requests
 rich
 prompt_toolkit
 J4useragent
+setuptools
