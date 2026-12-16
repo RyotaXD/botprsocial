@@ -39,4 +39,4 @@ if __name__ == "__main__":
 	except KeyboardInterrupt:
 		os.system("clear" if os.name != "nt" else "cls")
 		sys.exit(0)
-    
+	
