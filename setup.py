@@ -33,6 +33,6 @@ ext_modules = [
 
 setup(
 	name="botprsocial",
-	version="4.0.0",
+	version="5.1.0",
 	ext_modules=ext_modules,
-  )
+)
