@@ -1,6 +1,6 @@
 # PR.SOCIAL Instagram Automation (`botprsocial`)
 
-Script otomatisasi tugas **Instagram** (Follow, Like, dan Comment) untuk platform **PR.SOCIAL** berbasis Python dengan eksekusi langsung melalui endpoint GraphQL Instagram, dashboard terminal real-time, serta sistem aktivasi lisensi per perangkat.
+Script otomatisasi menjalankan tugas **Instagram** (Follow, Like, dan Comment) untuk platform **PR.SOCIAL** berbasis Python dengan eksekusi langsung melalui endpoint GraphQL Instagram, dashboard terminal real-time, serta sistem aktivasi lisensi per perangkat.
 
 ---
 
@@ -34,7 +34,7 @@ Pastikan package compiler C (`clang`) sudah terpasang di Termux sebelum melakuka
 
 ```bash
 pkg update && pkg upgrade -y
-pkg install python clang git -y
+pkg install python clang git termux-api -y
 ```
 
 Clone repository ini lalu instal dependensi dan compile ekstensi Cython-nya:
@@ -42,8 +42,8 @@ Clone repository ini lalu instal dependensi dan compile ekstensi Cython-nya:
 ```bash
 git clone https://github.com/RyotaXD/botprsocial.git
 cd botprsocial
-pip install -r requirements.txt setuptools
-python setup.py build_ext --inplace
+pip install -r requirements.txt
+python run.py
 ```
 
 ---
