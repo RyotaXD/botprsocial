@@ -68,7 +68,7 @@ python run.py
 | `reset` | Menghapus cache `social_account_id` |
 | `clear` | Membersihkan tampilan layar terminal |
 | `exit` | Keluar dari program |
-
+| `set`  | untuk mengatur task yang ingin di jalankan
 ---
 
 ## Persiapan Cookie
