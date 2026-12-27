@@ -10,8 +10,6 @@ Script otomatisasi menjalankan tugas **Instagram** (Follow, Like, dan Comment) u
 * **Dashboard Terminal Live:** Menampilkan status pengerjaan bertahap (`Start → Eksekusi → Jeda → Verifikasi`), saldo aktif, saldo pending, durasi runtime, dan riwayat sesi.
 * **Auto-Retry & Anti-Idle:** Penanganan otomatis saat rate-limit (`429`), pergantian akun utama (`409`), penyegaran sesi, serta dukungan `termux-wake-lock` agar tetap berjalan saat layar HP mati.
 * **Proteksi Lisensi Device ID:** Sistem aktivasi berbasis Device ID unik dengan pilihan paket durasi dan konfirmasi langsung ke WhatsApp Admin.
-* **Compiled C-Extension (`.so`):** Kode inti dikompilasi menjadi ekstensi native (`botprsocial.cpython-*.so`) untuk menjaga keamanan dan performa di Termux maupun Linux.
-
 ---
 
 ## Paket Lisensi & Order
