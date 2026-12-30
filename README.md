@@ -16,8 +16,7 @@ Script otomatisasi menjalankan tugas **Instagram** (Follow, Like, dan Comment) u
 
 | Durasi | Harga |
 | :--- | :--- |
-| **7 Days** | Rp 15.000 (`15K`) |
-| **30 Days** | Rp 25.000 (`35K`) |
+| **30 Days** | Rp 35.000 (`35K`) |
 
 1. Jalankan script dengan perintah `python run.py`.
 2. Pilih menu **`2` (Beli / Request Lisensi ke Admin)**, pilih durasi paket, dan masukkan username kamu.
